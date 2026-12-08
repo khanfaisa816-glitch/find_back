@@ -2034,23 +2034,25 @@ a.item-row:hover { background: var(--paper); border-color: var(--line); }
 .mobile-dock {
   display: none;
   position: fixed;
-  left: 50%;
-  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
   z-index: 45;
-  transform: translateX(-50%);
   align-items: center;
-  gap: 2px;
-  padding: 7px;
-  border-radius: 22px;
-  background: rgba(255, 255, 255, .9);
+  justify-content: space-around;
+  gap: 4px;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  border-radius: 0;
+  background: rgba(255, 255, 255, .96);
   backdrop-filter: blur(18px) saturate(150%);
-  border: 1px solid var(--line);
-  box-shadow: 0 20px 44px -18px rgba(11, 26, 20, .4);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 28px -18px rgba(11, 26, 20, .28);
 }
 .mobile-dock a {
   display: grid;
   place-items: center;
-  width: 48px;
+  width: 52px;
   height: 48px;
   border-radius: 16px;
   color: var(--muted);
